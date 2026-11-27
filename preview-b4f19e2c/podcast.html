@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>La Liebre Podcast — la liebre</title>
+  <link rel="stylesheet" href="css/estilo.css" />
+  <link rel="preconnect" href="https://use.typekit.net" crossorigin>
+  <link rel="stylesheet" href="https://use.typekit.net/bre6mdz.css">
+</head>
+<body>
+
+  <!-- BORRAR AL PASAR A PRODUCCION -->
+  <div class="aviso-preview">VERSIÓN DE PRUEBA — NO PUBLICADA</div>
+
+  <header class="cabecera">
+    <a class="cabecera__marca" href="index.html">
+      <img src="img/logo-header.png" alt="la liebre" />
+    </a>
+    <button class="cabecera__toggle" aria-expanded="false" aria-controls="menu"
+            aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="menu" id="menu">
+      <ul>
+        <li><a href="productora.html">PRODUCTORA</a></li>
+        <li><a href="estudio-de-mezcla.html">ESTUDIO DE MEZCLA</a></li>
+        <li><a href="grabacion-podcasts.html">GRABACIÓN &amp; PODCASTS</a></li>
+        <li><a href="podcast.html" aria-current="page">PODCAST</a></li>
+        <li><a href="cineclub-screenings.html">CINECLUB &amp; SCREENINGS</a></li>
+        <li><a href="hospitality.html">HOSPITALITY</a></li>
+        <li><a href="contacto.html">CONTACTO</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero--podcast">
+      <img src="img/podcast-hero.jpg" alt="Isabel Dávalos graba La Liebre Podcast con un invitado en el estudio, en blanco y negro" />
+    </section>
+
+    <section class="titular">
+      <h1>La Liebre Podcast</h1>
+      <p>Conversaciones de formato largo, sin prisa, grabadas en Quito. Isabel Dávalos habla con quienes miran el mundo desde un ángulo propio.</p>
+    </section>
+
+    <section class="podcast-escucha" aria-label="Escuchar el podcast">
+      <a class="boton boton--lleno" href="https://www.youtube.com/@LaLiebrePodcast" target="_blank" rel="noopener">YouTube</a>
+      <a class="boton" href="https://open.spotify.com/show/6KzfapXYVtrMy2psGlhTK3" target="_blank" rel="noopener">Spotify</a>
+    </section>
+
+    <section class="podcast-temporadas" aria-labelledby="temporadas-titulo">
+      <h2 id="temporadas-titulo">Temporadas</h2>
+      <p>La primera temporada, el Especial 25 años EDOC —los Encuentros del Otro Cine—, ya terminó. La segunda temporada empieza pronto.</p>
+    </section>
+
+    <section class="podcast-episodios" aria-labelledby="episodios-titulo">
+      <h2 id="episodios-titulo">Últimos episodios</h2>
+      <div class="podcast-player" id="podcast-player">
+        <p class="podcast-player__aviso">Cargando los episodios del canal…</p>
+      </div>
+      <ul class="podcast-lista" id="podcast-lista"></ul>
+      <p class="podcast-episodios__mas">
+        <a href="https://www.youtube.com/@LaLiebrePodcast" target="_blank" rel="noopener">Ver todos en YouTube</a>
+      </p>
+    </section>
+
+    <section class="banda banda--sala banda--marron banda--invertida podcast-retrato">
+      <img class="banda__foto" src="img/podcast-isabel.jpg" alt="Isabel Dávalos en el estudio de La Liebre, detrás de la consola" />
+      <div class="banda__texto">
+        <h2>Desde el estudio</h2>
+        <span class="banda__regla"></span>
+        <p>Cada episodio se graba en La Liebre, en González Suárez, con el mismo cuidado de sonido que un trabajo de cine.</p>
+      </div>
+    </section>
+
+    <section class="funcion funcion--simple funcion--inicio">
+      <p class="funcion__etiqueta">El estudio</p>
+      <p class="funcion__linea">¿Quieres grabar tu propio podcast?</p>
+      <a class="boton boton--oscuro" href="grabacion-podcasts.html">Conoce el espacio</a>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <img class="pie__logo" src="img/logo-pie.png" alt="la liebre" />
+    <div class="pie__datos">
+      <p class="pie__bloque"><strong>LA LIEBRE</strong> &bull; ESTUDIO &bull; PRODUCCIÓN</p>
+      <p class="pie__bloque">Av. González Suárez N31-54 y Gonessiat<br />Quito - Ecuador</p>
+      <p class="pie__bloque">
+        <a href="mailto:liebre@laliebrecine.com">liebre@laliebrecine.com</a><br />
+        <a href="tel:+593999924794">+593 99 992 4794</a>
+      </p>
+      <p class="pie__redes">
+        <a href="https://www.instagram.com/la.liebre.estudio/" target="_blank" rel="noopener">
+          <img src="img/icono-instagram.png" alt="" /> la.liebre.estudio
+        </a>
+        <a href="https://www.instagram.com/cineclub.uio/" target="_blank" rel="noopener">
+          <img src="img/icono-instagram.png" alt="" /> cineclub.uio
+        </a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/menu.js"></script>
+  <script src="js/podcast.js"></script>
+</body>
+</html>

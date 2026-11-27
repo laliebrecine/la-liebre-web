@@ -626,7 +626,7 @@ body { padding-bottom: 2.2rem; }
     transition: max-height 0.35s ease;
   }
 
-  .menu[data-abierto="true"] { max-height: 26rem; }
+  .menu[data-abierto="true"] { max-height: 32rem; }
 
   .menu ul { flex-direction: column; align-items: stretch; }
 
@@ -718,6 +718,196 @@ body { padding-bottom: 2.2rem; }
   }
   .pie__logo { width: 7rem; }
   .pie__redes { align-items: center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
+
+
+/* ---------------------------------------------------- PÁGINA PODCAST */
+.hero--podcast { margin-top: var(--alto-header); }
+.hero--podcast img { object-position: center center; }
+
+.podcast-escucha {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.2rem 2.2vw;
+  padding: 5.4vw 5vw 0;
+  background: var(--negro);
+}
+
+.podcast-escucha .boton {
+  width: auto;
+  min-width: clamp(160px, 16.67vw, 280px);
+}
+
+.podcast-episodios {
+  background: var(--negro);
+  padding: 7.2vw 7.34vw 7.8vw;
+  color: var(--beige);
+}
+
+.podcast-episodios h2 {
+  font-size: var(--t-banda-h);
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  text-align: center;
+  margin-bottom: 3.2vw;
+  color: var(--beige);
+}
+
+.podcast-player { max-width: 56rem; margin: 0 auto 3vw; }
+
+.podcast-player__marco {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000 center / cover no-repeat;
+  overflow: hidden;
+}
+
+.podcast-player__marco iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.podcast-player__titulo {
+  margin-top: 1.1rem;
+  font-size: var(--t-panel);
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--beige);
+}
+
+.podcast-player__fecha,
+.podcast-player__aviso {
+  margin-top: 0.35rem;
+  font-size: var(--t-pie);
+  font-weight: 500;
+  color: var(--gris-pie);
+}
+
+.podcast-lista {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.6vw;
+  max-width: 56rem;
+  margin: 0 auto;
+}
+
+.podcast-tarjeta {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background: var(--gris);
+  color: var(--beige);
+  border: 0;
+  cursor: pointer;
+  text-align: left;
+  font-family: inherit;
+  padding: 0;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.podcast-tarjeta img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #000;
+}
+
+.podcast-tarjeta__texto { padding: 0.9rem 1rem 1.15rem; display: flex; flex-direction: column; gap: 0.35rem; }
+
+.podcast-tarjeta__titulo {
+  font-size: clamp(14px, 1.15vw, 20px);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: 0.02em;
+}
+
+.podcast-tarjeta__fecha {
+  font-size: var(--t-pie);
+  font-weight: 500;
+  color: var(--gris-pie);
+}
+
+.podcast-tarjeta:hover,
+.podcast-tarjeta:focus-visible,
+.podcast-tarjeta.is-activa {
+  background: var(--naranja);
+  color: var(--negro);
+}
+
+.podcast-tarjeta:hover .podcast-tarjeta__fecha,
+.podcast-tarjeta:focus-visible .podcast-tarjeta__fecha,
+.podcast-tarjeta.is-activa .podcast-tarjeta__fecha { color: var(--marron); }
+
+.podcast-tarjeta:focus-visible { outline: 3px solid var(--beige); outline-offset: -3px; }
+
+.podcast-episodios__mas {
+  text-align: center;
+  margin-top: 2.4vw;
+  font-size: var(--t-boton);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.podcast-episodios__mas a { color: var(--naranja); }
+.podcast-episodios__mas a:hover { color: var(--beige); }
+
+/* El retrato es vertical: que se vea de cuerpo, no recortado a 4/3 */
+.podcast-retrato.banda--sala { grid-template-columns: 1fr 1.15fr; }
+.podcast-retrato .banda__foto {
+  aspect-ratio: 3 / 4;
+  object-position: center 35%;
+}
+
+
+.podcast-temporadas {
+  background: var(--negro);
+  color: var(--beige);
+  text-align: center;
+  padding: 5.4vw 7.34vw 0;
+}
+
+.podcast-temporadas h2 {
+  font-size: var(--t-banda-h);
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin-bottom: 1.6vw;
+  color: var(--beige);
+}
+
+.podcast-temporadas p {
+  margin-inline: auto;
+  max-width: 34em;
+  font-size: var(--t-panel);
+  font-weight: 400;
+  line-height: 1.3;
+  color: var(--claro);
+}
+
+@media (max-width: 900px) {
+  .podcast-temporadas { padding: 2.25rem 1.5rem 0; }
+  .podcast-temporadas h2 { margin-bottom: 0.85rem; }
+  .podcast-temporadas p { max-width: 100%; }
+  .podcast-escucha { padding: 2.25rem 1.5rem 0; gap: 0.75rem; }
+  .podcast-escucha .boton { width: 100%; max-width: 20rem; }
+  .podcast-episodios { padding: 2.75rem 1.5rem 3rem; }
+  .podcast-episodios h2 { margin-bottom: 1.5rem; }
+  .podcast-lista { grid-template-columns: 1fr; gap: 0.85rem; }
+  .podcast-tarjeta { flex-direction: row; align-items: stretch; }
+  .podcast-tarjeta img { width: 42%; aspect-ratio: 16 / 9; }
+  .podcast-retrato.banda--sala,
+  .podcast-retrato.banda--sala.banda--invertida { grid-template-columns: 1fr; }
+  .podcast-retrato .banda__foto { aspect-ratio: 3 / 4; }
 }
 
 @media (prefers-reduced-motion: reduce) {
