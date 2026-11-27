@@ -397,6 +397,179 @@ body { padding-bottom: 2.2rem; }
   color: var(--gris-pie);
 }
 
+
+/* ---------------------------------------------------- FUNCIÓN / RESERVAS
+   Bloque de la película de la semana, con el mismo enlace que la app. */
+.funcion {
+  background: var(--negro);
+  padding: 5.2vw 7.34vw 6vw;
+  color: var(--beige);
+}
+
+.funcion--inicio {
+  background: var(--naranja);
+  color: var(--negro);
+  padding: 4vw 7.34vw 4.6vw;
+}
+
+.funcion__etiqueta {
+  /* ~1.5x de --t-boton; tracking normal/ligero (era 0.18em) */
+  font-size: clamp(20px, 2.19vw, 42px);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  margin-bottom: 2.2vw;
+}
+
+.funcion--inicio .funcion__etiqueta { color: var(--negro); }
+
+.funcion__cuerpo {
+  display: grid;
+  grid-template-columns: minmax(140px, 16vw) 1fr;
+  gap: 3.2vw;
+  align-items: start;
+}
+
+.funcion__poster {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 2.5;
+  object-fit: cover;
+  background: var(--gris);
+}
+
+.funcion__datos h2 {
+  font-size: var(--t-banda-h);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: 0.03em;
+  color: var(--beige);
+}
+
+.funcion--inicio .funcion__datos h2 { color: var(--negro); }
+
+.funcion__creditos,
+.funcion__cuando,
+.funcion__extra {
+  font-size: var(--t-panel);
+  font-weight: 500;
+  line-height: 1.2;
+  margin-top: 0.45em;
+}
+
+.funcion__cuando { color: var(--naranja); }
+.funcion--inicio .funcion__cuando { color: var(--marron); }
+
+.funcion__extra { color: var(--claro); font-weight: 400; }
+.funcion--inicio .funcion__extra { color: var(--marron); }
+
+.funcion__sinopsis {
+  max-width: 42em;
+  font-size: var(--t-cuerpo);
+  font-weight: 400;
+  line-height: 1.25;
+  color: var(--claro);
+  margin: 0.4em 0 0;
+}
+
+.funcion .boton { margin-top: 0.6em; display: inline-flex; width: clamp(150px, 16.67vw, 320px); grid-column: 2; justify-self: start; }
+
+.boton--lleno {
+  background: var(--naranja);
+  color: var(--negro);
+  border-color: var(--naranja);
+}
+
+.boton--lleno:hover {
+  background: var(--beige);
+  color: var(--negro);
+  border-color: var(--beige);
+}
+
+.boton--oscuro {
+  background: var(--negro);
+  color: var(--beige);
+  border-color: var(--negro);
+}
+
+.boton--oscuro:hover {
+  background: var(--marron);
+  color: var(--beige);
+  border-color: var(--marron);
+}
+
+
+.banda--sala {
+  min-height: 0;
+  grid-template-columns: 1.35fr 1fr;
+}
+.banda--sala .banda__foto {
+  aspect-ratio: 4 / 3;
+  height: auto;
+  width: 100%;
+  object-fit: cover;
+}
+
+.funcion__sinopsis { grid-column: 2; margin-top: 0; }
+
+
+.funcion--simple {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.1rem;
+}
+
+.funcion--simple .funcion__etiqueta { margin-bottom: 0; }
+
+.funcion__linea {
+  /* ~1.5x de --t-panel; tracking normal */
+  font-size: clamp(27px, 3.28vw, 63px);
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+  max-width: 22em;
+}
+
+.funcion--simple .boton {
+  grid-column: auto;
+  justify-self: center;
+  margin-top: 0.4em;
+  /* ~1.5x de --t-boton; tracking más cerrado (era 0.06em) */
+  font-size: clamp(20px, 2.19vw, 42px);
+  letter-spacing: 0.02em;
+  width: auto;
+  min-width: clamp(200px, 22vw, 420px);
+  min-height: clamp(60px, 5.5vw, 108px);
+  padding: 0.7em 1.4em;
+}
+
+/* ---------------------------------------------------- GALERÍA DE SALA */
+.galeria {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  background: var(--negro);
+}
+
+.galeria__item { margin: 0; overflow: hidden; }
+.galeria__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  aspect-ratio: 3 / 2;
+}
+
+.galeria__item--vertical img { aspect-ratio: 3 / 4; }
+
+/* Tres fotos de las butacas, a continuación del CTA de reservas */
+.galeria--butacas {
+  grid-template-columns: repeat(3, 1fr);
+}
+.galeria--butacas .galeria__item img {
+  aspect-ratio: 4 / 3;
+}
+
 /* ------------------------------------------------------------------- PIE */
 .pie {
   background: #000;
@@ -517,6 +690,25 @@ body { padding-bottom: 2.2rem; }
   .banda__texto { padding: 2.5rem 1.5rem; }
   .banda__regla { margin: 1.25rem 0 1.25rem; }
   .banda__texto p { max-width: 100%; line-height: 1.25; }
+
+
+  /* Función de la semana */
+  .funcion, .funcion--inicio { padding: 2.5rem 1.5rem 3rem; }
+  .funcion__cuerpo { grid-template-columns: 7.5rem 1fr; gap: 1.25rem; align-items: start; }
+  .funcion__datos h2 { line-height: 1.05; }
+  .funcion__sinopsis { grid-column: 1 / -1; line-height: 1.35; margin-top: 0.5rem; }
+  .banda--sala, .banda--sala.banda--invertida { grid-template-columns: 1fr; }
+  .banda--sala .banda__foto { aspect-ratio: 4 / 3; }
+  .funcion .boton { grid-column: 1 / -1; width: 100%; max-width: 20rem; justify-content: center; margin-top: 0.75rem; }
+
+  /* Galería */
+  .galeria { grid-template-columns: 1fr; }
+  .galeria__item img,
+  .galeria__item--vertical img { aspect-ratio: 3 / 2; }
+  /* En teléfono: la de frente a todo el ancho y las otras dos debajo */
+  .galeria--butacas { grid-template-columns: 1fr 1fr; }
+  .galeria--butacas .galeria__item:first-child { grid-column: 1 / -1; }
+  .galeria--butacas .galeria__item img { aspect-ratio: 4 / 3; }
 
   /* Pie */
   .pie {
