@@ -395,6 +395,15 @@ body { padding-bottom: 2.2rem; }
 }
 
 .equipos__grupo li + li { margin-top: 0.35em; }
+.equipos__descarga { margin-top: 1.6em; }
+.equipos__descarga .boton {
+  display: inline-flex;
+  width: auto;
+  max-width: 100%;
+  min-height: 0;
+  padding: 0.75em 1.25em;
+}
+
 
 /* ---------------------------------------------------- BANDAS DE SERVICIO */
 .banda {
@@ -755,6 +764,10 @@ body { padding-bottom: 2.2rem; }
   .equipos__lista { grid-template-columns: 1fr; gap: 2rem; }
   .equipos__grupo p,
   .equipos__grupo li { line-height: 1.4; }
+
+  .equipos__descarga { margin-top: 1.25rem; }
+  .equipos__descarga .boton { width: 100%; max-width: 20rem; justify-content: center; }
+
 
   /* Bandas: la foto se apila arriba del texto */
   .banda, .banda--invertida { grid-template-columns: 1fr; min-height: 0; }
